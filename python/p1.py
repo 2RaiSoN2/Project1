@@ -176,7 +176,7 @@ def run_streamlit_app():
                 "Longitude": "{:.2f}",
                 "Price_USD": "${:,.0f}"
             }),
-            use_container_width=True
+            width="stretch"
         )
 
         # Опис ознак
@@ -188,7 +188,7 @@ def run_streamlit_app():
 
         # Статистичні показники (describe)
         with st.expander("🔍 Переглянути статистичний опис (df.describe())"):
-            st.dataframe(df[feature_cols + ["Price_USD"]].describe().T.style.format("{:.2f}"), use_container_width=True)
+            st.dataframe(df[feature_cols + ["Price_USD"]].describe().T.style.format("{:.2f}"), width="stretch")
 
         # Географічна карта
         with st.expander("🗺️ Географічне розташування об'єктів у Каліфорнії"):
@@ -236,7 +236,7 @@ def run_streamlit_app():
 
             st.dataframe(
                 coef_df.style.format({"Коефіцієнт (вага)": "{:+.4f}"}),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 
@@ -281,7 +281,7 @@ def run_streamlit_app():
                 "Різниця / Помилка ($)": "{:+,.0f}",
                 "Помилка (%)": "{:.1f}%"
             }),
-            use_container_width=True
+            width="stretch"
         )
 
     # ==========================================
