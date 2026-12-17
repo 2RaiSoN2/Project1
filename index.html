@@ -853,6 +853,88 @@
               </a>
             </div>
           </article>
+
+          <article class="project-card-featured">
+            <div class="project-card-header">
+              <div class="project-badge-group">
+                <span class="proj-badge highlight">ОШІ // Проєкт №3</span>
+                <span class="proj-badge">OpenCV</span>
+                <span class="proj-badge">Python</span>
+                <span class="proj-badge stlite">⚡ Stlite WebAssembly</span>
+              </div>
+              <span class="proj-version mono">v1.0.0 // LIVE</span>
+            </div>
+
+            <div class="project-card-body">
+              <div class="project-info-main">
+                <h3 class="project-title">OpenCV — Підрахунок геометричних фігур (Canny)</h3>
+                <p class="project-description">
+                  Інтерактивний застосунок комп'ютерного зору на базі OpenCV для автоматичного підрахунку кількості геометричних фігур на зображенні <code>figures.png</code>. Реалізує повний конвеєр обробки: переведення у відтінки сірого, фільтр Гауса для придушення шуму, детектор меж Canny з інтерактивними порогами (Threshold 1 і Threshold 2), пошук зовнішніх контурів і фільтрацію за площею (<code>contourArea &gt; 50</code>).
+                </p>
+
+                <div class="project-specs-grid">
+                  <div class="proj-spec-box">
+                    <span class="proj-spec-label">Алгоритм:</span>
+                    <span class="proj-spec-val">Canny Edge Detector + findContours</span>
+                  </div>
+                  <div class="proj-spec-box">
+                    <span class="proj-spec-label">Вхідні дані:</span>
+                    <span class="proj-spec-val">figures.png (геометричні фігури)</span>
+                  </div>
+                  <div class="proj-spec-box">
+                    <span class="proj-spec-label">Етапи обробки:</span>
+                    <span class="proj-spec-val">Gray → GaussianBlur → Canny → Contours</span>
+                  </div>
+                  <div class="proj-spec-box">
+                    <span class="proj-spec-label">Середовище запуску:</span>
+                    <span class="proj-spec-val">Stlite / Pyodide (Wasm в браузері)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-interactive-preview">
+                <div class="preview-mockup-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-dot"></span>
+                  <span class="mock-dot"></span>
+                  <span class="mock-title mono">stlite://python/p3.html</span>
+                </div>
+                <div class="preview-content">
+                  <div class="preview-metrics-preview">
+                    <div class="prev-metric">
+                      <span class="prev-num">50 / 150</span>
+                      <span class="prev-label">Пороги Canny (за замовч.)</span>
+                    </div>
+                    <div class="prev-metric">
+                      <span class="prev-num">4 етапи</span>
+                      <span class="prev-label">Візуалізація пайплайну</span>
+                    </div>
+                  </div>
+                  <p class="preview-note">
+                    Застосунок працює повністю на стороні клієнта за допомогою технології <strong>WebAssembly</strong> без потреби у бекенд-сервері.
+                  </p>
+                  <a href="python/p3.html" class="btn-primary project-launch-action" title="Відкрити інтерактивний лічильник фігур OpenCV">
+                    <span>Запустити проєкт (Stlite)</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-footer">
+              <div class="project-tech-tags">
+                <span class="tech-tag">#opencv</span>
+                <span class="tech-tag">#canny</span>
+                <span class="tech-tag">#computer-vision</span>
+                <span class="tech-tag">#numpy</span>
+                <span class="tech-tag">#webassembly</span>
+              </div>
+              <a href="python/p3.html" class="project-inline-link" title="Перейти до повної сторінки моделі">
+                <span>Перейти до моделі</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>

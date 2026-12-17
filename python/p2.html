@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <title>Дерево прийняття рішень — Контрольна робота (stlite) // Проєкт №2</title>
+  <title>Дерево прийняття рішень (stlite) // Проєкт №2</title>
 
   <!-- Stlite CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.0/build/stlite.css" />
@@ -113,7 +114,9 @@
     }
 
     @keyframes spin {
-      to { transform: rotate(360deg); }
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     .loader-title {
@@ -146,6 +149,7 @@
     }
   </style>
 </head>
+
 <body>
   <!-- Верхній бар швидкого повернення -->
   <header class="top-nav-bar">
@@ -162,7 +166,8 @@
       <div class="spinner"></div>
       <h2 class="loader-title">Запуск Stlite в браузері</h2>
       <p class="loader-desc">
-        Завантаження Pyodide WebAssembly та модулів <code>scikit-learn</code>, <code>pandas</code>, <code>matplotlib</code>...
+        Завантаження Pyodide WebAssembly та модулів <code>scikit-learn</code>, <code>pandas</code>,
+        <code>matplotlib</code>...
       </p>
       <span class="loader-badge">🌳 Дерево прийняття рішень через WebAssembly</span>
     </div>
@@ -230,4 +235,5 @@
     initStlite();
   </script>
 </body>
+
 </html>

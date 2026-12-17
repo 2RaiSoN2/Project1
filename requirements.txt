@@ -12,3 +12,6 @@ seaborn
 
 # Машинне навчання (використовується в python/p1.py)
 scikit-learn
+
+# Комп'ютерний зір (використовується в python/p3.py)
+opencv-python
